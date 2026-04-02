@@ -14,7 +14,9 @@ and you can tackle the problem in a wide range of ways.
 
 -   Document tradeoffs, the rationale behind your technical choices, or things you would do or do differently if you were able to spend more time on the project or do it again.
 
--   Use whatever languages, libraries, tools etc. you feel like. 
+-   Use whatever languages, libraries, tools etc. you feel like.
+
+-   Provide suggestions on how to operate your solution think delivery, deployment, scalability and observability.
 
 ## The Problem
 
