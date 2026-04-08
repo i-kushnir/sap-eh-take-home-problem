@@ -36,4 +36,4 @@ You can choose the criteria based on any of the options available - bike trail v
 
 Your assignment is to help us find a trail that suits our requirement.
 
-Trail head data is [located here](https://opendata-bouldercounty.hub.arcgis.com/datasets/3a950053bbef46c6a3c2abe3aceee3de_0/explore) and we have included a CSV in this repo containing trail data for you to use: BoulderTrailHeads.csv
+Trail head data is [located here](https://opendata-bouldercounty.hub.arcgis.com/datasets/3a950053bbef46c6a3c2abe3aceee3de_0/explore) and we have included a CSV in this repo containing trail data for you to use: [BoulderTrailHeads.csv](BoulderTrailHeads.csv)
